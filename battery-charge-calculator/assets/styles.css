@@ -1,0 +1,13 @@
+/* Minimal custom styles */
+body {
+  background-color: #f8f9fa;
+}
+
+.card-header {
+  font-weight: 600;
+}
+
+.input-group > .form-select {
+  flex: 0 0 auto;
+}
+
